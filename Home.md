@@ -23,7 +23,7 @@
 ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/make_surfaces.jpg)
 * ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/surfaces.jpg)
 
-# Flatten & Save
+# Flatten & Save All Channels
 ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/flatten_all.jpg)
 
 # View Ortho Slices (flattened)
