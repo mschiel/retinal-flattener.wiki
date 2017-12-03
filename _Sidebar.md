@@ -4,6 +4,6 @@
 * [Upsample](https://github.com/mschiel/retinal-flattener/wiki#upsample)
 * [Find Cell Bodies](https://github.com/mschiel/retinal-flattener/wiki#find-cell-bodies)
 * [Make Surfaces](https://github.com/mschiel/retinal-flattener/wiki#make-surfaces)
-* [Flatten & Save](https://github.com/mschiel/retinal-flattener/wiki#flatten--save)
+* [Flatten & Save All Channels](https://github.com/mschiel/retinal-flattener/wiki#flatten--save-all-channels)
 * [View Ortho Slices (Flattened)](https://github.com/mschiel/retinal-flattener/wiki#view-ortho-slices-flattened)
 * [Flatten & Save (with thickness scaling)](https://github.com/mschiel/retinal-flattener/wiki#flatten--save-with-thickness-scaling)
