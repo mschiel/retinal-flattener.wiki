@@ -11,6 +11,7 @@
 * ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/slice_browser.jpg)
 
 # Upsample
+![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/upsample.jpg)
 
 # Find Cell Bodies
 
