@@ -29,6 +29,7 @@
 # View Ortho Slices (flattened)
 ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/view_flattened.jpg)
 * ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/view_flattened2.jpg)
+* ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/flatten_ch2.jpg)
 
 # Flatten & Save (with thickness scaling)
 ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/flatten_all_scale.jpg)
