@@ -14,6 +14,7 @@
 ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/upsample.jpg)
 
 # Find Cell Bodies
+![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/find_cell_bodies.jpg)
 
 # Make Surfaces
 
