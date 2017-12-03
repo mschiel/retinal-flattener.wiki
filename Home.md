@@ -4,7 +4,7 @@
 ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/load_file_small.jpg)
 * ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/save_file.jpg)
 
-# View Ortho Slices
+# View Ortho Slices (original)
 ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/view_ortho_slices_1a.jpg)
 * ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/slice_browser.jpg)
 
@@ -23,3 +23,11 @@
 * ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/surfaces.jpg)
 
 # Flatten & Save
+![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/flatten_all.jpg)
+
+# View Ortho Slices (flattened)
+![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/view_flattened.jpg)
+* ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/view_flattened2.jpg)
+
+# Flatten & Save (with thickness scaling)
+![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/flatten_all_scale.jpg)
