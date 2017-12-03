@@ -10,6 +10,8 @@
 
 * ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/slice_browser.jpg)
 
+* ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/view_ortho_slices2.jpg)
+
 # Upsample
 ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/upsample.jpg)
 
