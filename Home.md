@@ -1,9 +1,10 @@
 # Install
 
 # Load file
-![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/load_file.jpg)
+![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/load_file_small.jpg)
 
 # View Ortho Slices
+![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/view_ortho_slices_small.jpg)
 
 # Upsample
 
