@@ -2,14 +2,13 @@
 
 # Load file
 ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/load_file_small.jpg)
-
 * ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/save_file.jpg)
 
 # View Ortho Slices
-![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/view_ortho_slices_small.jpg)
-
+![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/view_ortho_slices_1a.jpg)
 * ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/slice_browser.jpg)
 
+![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/view_ortho_slices_1b.jpg)
 * ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/view_ortho_slices2.jpg)
 
 # Upsample
@@ -17,7 +16,6 @@
 
 # Find Cell Bodies
 ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/find_cell_bodies.jpg)
-
 * ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/find_cell_bodies2.jpg)
 
 # Make Surfaces
