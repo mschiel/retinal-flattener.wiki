@@ -2,3 +2,8 @@
 * [Load File](https://github.com/mschiel/retinal-flattener/wiki#load-file)
 * [View Ortho Slices (Original)](https://github.com/mschiel/retinal-flattener/wiki#view-ortho-slices-original)
 * [Upsample](https://github.com/mschiel/retinal-flattener/wiki#upsample)
+* [Find Cell Bodies](https://github.com/mschiel/retinal-flattener/wiki#find-cell-bodies)
+* [Make Surfaces](https://github.com/mschiel/retinal-flattener/wiki#make-surfaces)
+* [Flatten & Save](https://github.com/mschiel/retinal-flattener/wiki#flatten--save)
+* [View Ortho Slices (Flattened)](https://github.com/mschiel/retinal-flattener/wiki#view-ortho-slices-flattened)
+* [Flatten & Save (with thickness scaling)](https://github.com/mschiel/retinal-flattener/wiki#flatten--save-with-thickness-scaling)
