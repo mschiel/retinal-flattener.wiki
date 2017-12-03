@@ -19,6 +19,7 @@
 * ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/find_cell_bodies2.jpg)
 
 # Make Surfaces
+![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/make_surfaces.jpg)
 * ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/surfaces.jpg)
 
 # Flatten & Save
