@@ -1,2 +1,2 @@
-Install
-Load file
+* Install
+* Load file
