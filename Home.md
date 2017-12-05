@@ -1,4 +1,4 @@
-| ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/sequence.jpg) |
+| ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/sequence2.jpg) |
 | --- |
 # 0. Install
 [https://github.com/mschiel/retinal-flattener/releases](https://github.com/mschiel/retinal-flattener/releases)
