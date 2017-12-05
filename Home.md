@@ -4,7 +4,6 @@
 # 1. Load file
 ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/load_file_small.jpg)
 * ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/save_file.jpg)
-
 # View Ortho Slices (original)
 ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/view_ortho_slices_1a.jpg)
 * ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/slice_browser.jpg)
@@ -17,6 +16,8 @@
 
 # 3. Find Cell Bodies
 ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/find_cell_bodies.jpg)
+# View Ortho Slices (upsampled)
+![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/view_ortho_slices_1c.jpg)
 * ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/find_cell_bodies2.jpg)
 
 # 4. Make Surfaces
@@ -25,12 +26,10 @@
 
 # 5. Flatten & Save All Channels
 ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/flatten_all.jpg)
-
 # View Ortho Slices (flattened)
 ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/view_flattened.jpg)
 * ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/view_flattened2.jpg)
 * ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/flatten_ch2_small.jpg)
-
 # Flatten & Save (with thickness scaling)
 ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/flatten_all_scale.jpg)
 * ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/view_flattened_scaled.jpg)
