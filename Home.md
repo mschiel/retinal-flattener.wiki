@@ -1,7 +1,7 @@
-# Install
+# 0. Install
 [https://github.com/mschiel/retinal-flattener/releases](https://github.com/mschiel/retinal-flattener/releases)
 
-# Load file
+# 1. Load file
 ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/load_file_small.jpg)
 * ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/save_file.jpg)
 
@@ -12,18 +12,18 @@
 ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/view_ortho_slices_1b.jpg)
 * ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/view_ortho_slices2.jpg)
 
-# Upsample
+# 2. Upsample
 ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/upsample.jpg)
 
-# Find Cell Bodies
+# 3. Find Cell Bodies
 ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/find_cell_bodies.jpg)
 * ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/find_cell_bodies2.jpg)
 
-# Make Surfaces
+# 4. Make Surfaces
 ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/make_surfaces.jpg)
 * ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/surfaces.jpg)
 
-# Flatten & Save All Channels
+# 5. Flatten & Save All Channels
 ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/flatten_all.jpg)
 
 # View Ortho Slices (flattened)
