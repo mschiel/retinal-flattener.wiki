@@ -7,7 +7,7 @@
 
 # View Ortho Slices (original)
 | <img src="https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/view_ortho_slices_1a.jpg" width="377"> | ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/slice_browser.jpg) |
-| --- | --- |
+| :---: | :---: |
 
 | <img src="https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/view_ortho_slices_1b.jpg" width="377"> | ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/view_ortho_slices2.jpg) |
 | --- | --- |
