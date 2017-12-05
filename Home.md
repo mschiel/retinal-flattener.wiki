@@ -20,6 +20,7 @@ After the file has been loaded, you can open the orthogonal slice viewer with th
 | --- | --- |
 
 # 2. Upsample
+Upsampling is normally not necessary, you can just click the "Upsample" button to get to the next step.  However if you want to upsample the image stack you can first click "enable upsampling", input the desired x,y,z usampling factors, and then click "Upsample" (this may take a significant time to complete, depending on how large the upsampling factors).
 | <img src="https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/upsample.jpg" > | ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/blank_fit.jpg) |
 | --- | --- |
 
