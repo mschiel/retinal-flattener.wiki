@@ -1,7 +1,7 @@
 | ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/sequence2.jpg) |
 | --- |
-# 0. Install
-[https://github.com/mschiel/retinal-flattener/releases](https://github.com/mschiel/retinal-flattener/releases)
+# 0. Install    
+Run the latest windows installer [release](https://github.com/mschiel/retinal-flattener/releases/tag/v17.1) (Matlab Compiler Runtime will also be installed from the web).
 
 # 1. Load file
 | <img src="https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/load_file_small.jpg" > | ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/save_file_fit.jpg) |
