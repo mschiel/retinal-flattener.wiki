@@ -30,6 +30,8 @@
 | --- | --- |
 | <img src="https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/view_ortho_slices_1c.jpg" > | ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/surfaces.jpg) |
 
+# Add Correction Points
+
 
 # 5. Flatten & Save All Channels
 | <img src="https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/flatten_all.jpg" > | ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/blank_fit.jpg) |
@@ -43,7 +45,6 @@
 | --- | --- |
 |  | ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/view_flattened_scaled2.jpg) |
 
-# Add Correction Points
 
 
 ***
