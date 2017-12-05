@@ -8,3 +8,8 @@
 5.  [Flatten & Save All Channels](https://github.com/mschiel/retinal-flattener/wiki#5-flatten--save-all-channels)
 >*  [View Ortho Slices (Flattened)](https://github.com/mschiel/retinal-flattener/wiki#view-ortho-slices-flattened)
 >*  [Flatten & Save (with thickness scaling)](https://github.com/mschiel/retinal-flattener/wiki#flatten--save-with-thickness-scaling)
+*  [Add Correction Points](https://github.com/mschiel/retinal-flattener/wiki#add-correction-points)
+
+***
+
+[Code sources](https://github.com/mschiel/retinal-flattener/wiki#code-sources)
