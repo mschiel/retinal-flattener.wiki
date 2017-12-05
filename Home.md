@@ -1,13 +1,15 @@
+| ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/sequence.jpg) |
+| --- |
 # 0. Install
 [https://github.com/mschiel/retinal-flattener/releases](https://github.com/mschiel/retinal-flattener/releases)
 
 # 1. Load file
 | <img src="https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/load_file_small.jpg" > | ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/save_file_fit.jpg) |
-| :---: | --- |
+| --- | --- |
 
 # View Ortho Slices (original)
 | <img src="https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/view_ortho_slices_1a.jpg" > | ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/slice_browser.jpg) |
-| :---: | --- |
+| --- | --- |
 
 | <img src="https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/view_ortho_slices_1b.jpg" > | ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/view_ortho_slices2.jpg) |
 | --- | --- |
