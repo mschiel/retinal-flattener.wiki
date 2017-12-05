@@ -3,7 +3,7 @@
 
 # 1. Load file
 | <img src="https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/load_file_small.jpg" width="377"> | ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/save_file.jpg) |
-| --- | --- |
+| :---: | :---: |
 
 # View Ortho Slices (original)
 | <img src="https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/view_ortho_slices_1a.jpg" width="377"> | ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/slice_browser.jpg) |
