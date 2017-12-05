@@ -11,7 +11,7 @@ Click "Load file" and choose file to load.  Both .lsm and .tif files can be read
 | --- | --- |
 
 # View Ortho Slices (original)
-After the file has been loaded, you can open the orthogonal slice viewer with the "View Ortho Slices" button in the lower right.  You can also select which to channel (i.e. channel 1 or channel 2) to view right above this button before opening the viewer.  The "volume to view" should be set original once a file has been loaded as well.    
+After the file has been loaded, you can open the orthogonal slice viewer with the "View Ortho Slices" button in the lower right.  You can also select which to channel (i.e. "channel 1" or "channel 2") to view right above this button before opening the viewer.  The "volume to view" drop down menu above this should be set "original" once a file has been loaded as well.    
 
 | <img src="https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/view_ortho_slices_1a.jpg" > | ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/slice_browser.jpg) |
 | --- | --- |
