@@ -2,41 +2,41 @@
 [https://github.com/mschiel/retinal-flattener/releases](https://github.com/mschiel/retinal-flattener/releases)
 
 # 1. Load file
-| <img src="https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/load_file_small.jpg" width="377"> | ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/save_file_fit.jpg) |
+| <img src="https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/load_file_small.jpg" > | ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/save_file_fit.jpg) |
 | :---: | --- |
 
 # View Ortho Slices (original)
-| <img src="https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/view_ortho_slices_1a.jpg" width="377"> | ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/slice_browser.jpg) |
+| <img src="https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/view_ortho_slices_1a.jpg" > | ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/slice_browser.jpg) |
 | :---: | --- |
 
-| <img src="https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/view_ortho_slices_1b.jpg" width="377"> | ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/view_ortho_slices2.jpg) |
+| <img src="https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/view_ortho_slices_1b.jpg" > | ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/view_ortho_slices2.jpg) |
 | --- | --- |
 
 # 2. Upsample
-| <img src="https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/upsample.jpg" width="377"> | ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/blank_fit.jpg) |
+| <img src="https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/upsample.jpg" > | ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/blank_fit.jpg) |
 | --- | --- |
 
 # 3. Find Cell Bodies
-| <img src="https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/find_cell_bodies.jpg" width="377"> | ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/blank_fit.jpg) |
+| <img src="https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/find_cell_bodies.jpg" > | ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/blank_fit.jpg) |
 | --- | --- |
 # View Ortho Slices (upsampled)
-| <img src="https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/view_ortho_slices_1c.jpg" width="377"> | ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/find_cell_bodies2.jpg) |
+| <img src="https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/view_ortho_slices_1c.jpg" > | ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/find_cell_bodies2.jpg) |
 | --- | --- |
 
 # 4. Make Surfaces
 | ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/make_surfaces.jpg) |  |
 | --- | --- |
-| <img src="https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/view_ortho_slices_1c.jpg" width="377"> | ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/surfaces.jpg) |
+| <img src="https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/view_ortho_slices_1c.jpg" > | ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/surfaces.jpg) |
 
 
 # 5. Flatten & Save All Channels
-| <img src="https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/flatten_all.jpg" width="377"> | ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/blank_fit.jpg) |
+| <img src="https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/flatten_all.jpg" > | ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/blank_fit.jpg) |
 | --- | --- |
 # View Ortho Slices (flattened)
-| <img src="https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/view_flattened.jpg" width="377"> | ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/view_flattened2.jpg) |
+| <img src="https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/view_flattened.jpg" > | ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/view_flattened2.jpg) |
 | --- | --- |
 |  | ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/flatten_ch2_small.jpg) |
 # Flatten & Save (with thickness scaling)
-| <img src="https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/flatten_all_scale.jpg" width="377"> | ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/view_flattened_scaled.jpg) |
+| <img src="https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/flatten_all_scale.jpg" > | ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/view_flattened_scaled.jpg) |
 | --- | --- |
 |  | ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/view_flattened_scaled2.jpg) |
