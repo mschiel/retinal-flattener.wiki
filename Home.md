@@ -11,6 +11,8 @@ Click "Load file" and choose file to load.  Both .lsm and .tif files can be read
 | --- | --- |
 
 # View Ortho Slices (original)
+After the file has been loaded, you can open the orthogonal slice viewer with the "View Ortho Slices" button in the lower right.    
+
 | <img src="https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/view_ortho_slices_1a.jpg" > | ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/slice_browser.jpg) |
 | --- | --- |
 
