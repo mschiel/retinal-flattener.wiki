@@ -53,11 +53,11 @@
 http://github.com/uygarsumbul/rgc
 * SliceBrowser, Copyright (c) 2010, Marian Uhercik
 https://www.mathworks.com/matlabcentral/fileexchange/20604-3d-slice-viewer
-* gridfit, Copyright (c) 2016, John D'Errico
+* gridfit, Copyright (c) 2016, John D'Errico    
 https://www.mathworks.com/matlabcentral/fileexchange/8998-surface-fitting-using-gridfit    
-* tiffread, Copyright (c) 2016, Matthew Eicholtz
+* tiffread, Copyright (c) 2016, Matthew Eicholtz    
 https://www.mathworks.com/matlabcentral/fileexchange/60037-tiffread
-* flexinterpn, Copyright (c) 2010, Jochen Weber
+* flexinterpn, Copyright (c) 2010, Jochen Weber    
 https://github.com/cjhammond/neuroelf
-* peakdet, Eli Billauer
+* peakdet, Eli Billauer    
 http://www.billauer.co.il/peakdet.html
