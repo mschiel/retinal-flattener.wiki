@@ -5,7 +5,7 @@ Run the latest windows installer executable (Matlab Compiler Runtime will also b
 [RetinalFlattener17_web_installer](https://github.com/mschiel/retinal-flattener/releases/tag/v17.1)
 
 # 1. Load file
-Click "Load file" and choose file to load.  Both .lsm and .tif files can be read (choose which extension to show files for at the bottom of the pop up box).  The CHaT immunostaining needs to be in channel 1 (if it is not you can select a different channel switch with channel 1 before you click "Load file").  Up to 3 channels can be loaded from one file.
+Click "Load file" and choose file to load.  Both .lsm and .tif files can be read (choose which extension to show files for at the bottom of the pop up box).  The CHaT immunostaining needs to be in channel 1 (if it is not you can select a different channel switch with channel 1 before you click "Load file").  Up to 3 channels can be loaded from one file.    
 | <img src="https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/load_file_small.jpg" > | ![alt txt](https://github.com/mschiel/retinal-flattener/blob/master/wiki/images/save_file_fit.jpg) |
 | --- | --- |
 
