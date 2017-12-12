@@ -2,7 +2,9 @@
 | --- |
 # 0. Install    
 Run the latest windows installer executable (this will also install the necessary Matlab Compiler Runtime will from the web):   
-[RetinalFlattener17_web_installer](https://github.com/mschiel/retinal-flattener/releases/tag/v17.1)
+[RetinalFlattener17_web_installer](https://github.com/mschiel/retinal-flattener/releases/tag/v17.1)    
+We also now have a [Fiji plugin](https://github.com/mschiel/retinal-flattener/releases/tag/v17.FJ) for Windows!    
+(Note: as described in the release notes for our Fiji plugin, the 2 plugin files must be moved to Fiji's plugin folder, Matlab runtime installed, and Fiji's guava jar file replaced with an earlier version).
 
 # 1. Load file
 Click "Load file" and choose file to load.  Both .lsm and .tif files can be read (choose which extension to show files for at the bottom of the pop up box).  The CHaT immunostaining needs to be in channel 1 (if it is not you can select a different channel to switch with channel 1 before you click "Load file").  Up to 3 channels can be loaded from one file.    
